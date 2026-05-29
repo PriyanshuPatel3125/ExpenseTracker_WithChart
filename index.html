@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="media.css">
+</head>
+
+<body>
+  <h1 class="headingTxt">Expense Tracker with Charts</h1>
+  <div class="main-tracker">
+    <div class="tracker">
+      <div class="total-pera">
+        <p class="pera">Total Balance</p>
+        <h2 class="numVal">₹0</h2>
+      </div>
+      <div class="bothPart">
+        <div class="income">
+          <h4>Income</h4>
+          <p class="zero" id="incomeNum">₹0</p>
+        </div>
+        <div class="Expense">
+          <h4>Expense</h4>
+          <p class="zero" id="expenseNum">₹0</p>
+        </div>
+      </div>
+    </div>
+    <div class="inputValue">
+      <input type="text" placeholder="Enter Title..." class="txtValue">
+      <input type="number" placeholder="Enter Amount..." class="numberVal">
+      <select id="incomeValue">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button class="btnTransactions">Add Transaction</button>
+    </div>
+  </div>
+  <div class="ulList">
+    <h3 class="ulTxt">Expense History</h3>
+    <ul class="underList"></ul>
+  </div>
+  <!-- CHART SECTION -->
+  <div class="charts">
+
+    <div class="chartBox">
+      <h2>Pie Chart</h2>
+      <canvas id="pieChart"></canvas>
+    </div>
+
+    <div class="chartBox">
+      <h2>Bar Graph</h2>
+      <canvas id="barChart"></canvas>
+    </div>
+
+  </div>
+  <!-- Chart JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="scrpit.js"></script>
+</body>
+
+</html>

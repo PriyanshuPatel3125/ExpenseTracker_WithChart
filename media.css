@@ -1,0 +1,240 @@
+@media screen and (max-width: 770px) {
+  .headingTxt {
+    text-align: center;
+  }
+
+  .tracker {
+    width: 90vw;
+  }
+
+  .inputValue {
+    width: 87vw;
+  }
+
+  .inputValue input {
+    width: 85vw;
+  }
+
+  #incomeValue {
+    width: 85.8vw;
+  }
+
+  .btnTransactions {
+    width: 85vw;
+  }
+
+  .bothPart .income {
+    width: 25vw;
+  }
+
+  .bothPart .Expense {
+    width: 25vw;
+  }
+
+  .charts {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .chartBox {
+    width: 85vw;
+  }
+}
+
+@media screen and (max-width: 431px) {
+
+  .tracker {
+    width: 85vw;
+  }
+
+  .inputValue {
+    width: 80vw;
+  }
+
+  .headingTxt {
+    font-size: 25px;
+  }
+
+  .ulList .ulTxt {
+    font-size: 25px;
+  }
+
+  .inputValue input {
+    width: 22rem;
+  }
+
+  #incomeValue {
+    width: 22.8rem;
+  }
+
+  .btnTransactions {
+    width: 23rem;
+  }
+
+  .list {
+    width: 21.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .bothPart .Expense {
+    width: 8rem;
+  }
+
+  .bothPart .income {
+    width: 8rem;
+  }
+
+  .chartBox {
+    width: 85vw;
+  }
+
+  .chartBox canvas {
+    width: 70vw !important;
+    height: 300px !important;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .main-tracker {
+    width: 22.5rem;
+  }
+
+  .inputValue input {
+    width: 18rem;
+  }
+
+  #incomeValue {
+    width: 18.8rem;
+  }
+
+  .btnTransactions {
+    width: 19rem;
+  }
+
+  .list {
+    width: 17.5rem;
+  }
+
+  .pera {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+  }
+
+  .span {
+    font-size: 19px;
+  }
+
+  .rupees {
+    font-size: 15px;
+  }
+
+  .bothPart .Expense {
+    width: 6rem;
+  }
+
+  .bothPart .income {
+    width: 6rem;
+  }
+
+  .chartBox {
+    margin: 10px 0px 25px 0px;
+    width: 80vw;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .btnTransactions {
+    width: 17rem;
+  }
+
+  .inputValue input {
+    width: 16rem;
+  }
+
+  .headingTxt {
+    font-size: 20px;
+  }
+
+  .tracker .pera {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+  }
+
+
+  .tracker h2 {
+    font-size: 35px;
+  }
+
+  #incomeValue {
+    width: 16.8rem;
+  }
+
+  .bothPart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 30px 0px 30px 0px;
+    gap: 20px;
+  }
+
+  .bothPart .income {
+    width: 13rem;
+  }
+
+  .bothPart .Expense {
+    width: 13rem;
+  }
+
+  .list {
+    display: flex;
+    width: 15.5rem;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .pera {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+  }
+
+  .span {
+    font-size: 21px;
+  }
+
+  .rupees {
+    font-size: 16px;
+  }
+
+  .cencle {
+    width: 100px;
+    height: 35px;
+  }
+
+  .chartBox canvas {
+    width: 100% !important;
+    height: 300px !important;
+  }
+}
+
+@media screen and (max-width: 320px) {
+  .main-tracker {
+    width: 20rem;
+  }
+
+  .tracker {
+    width: 81vw;
+  }
+
+  .inputValue {
+    width: 74vw;
+  }
+}
